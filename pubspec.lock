@@ -117,10 +117,10 @@ packages:
     dependency: transitive
     description:
       name: cupertino_ui
-      sha256: c3eaf7f5bdfee36deb0b14a4cbf7602f1b6b8d8b8576b81f38fc08c25881c94c
+      sha256: "97e193a476a8aae209594f9378dfffe4912ab9a4fe9616a8caacdcb788a8133f"
       url: "https://pub.dev"
     source: hosted
-    version: "1.1.7"
+    version: "1.1.8"
   dart_style:
     dependency: transitive
     description:
@@ -289,18 +289,18 @@ packages:
     dependency: transitive
     description:
       name: googleapis_auth
-      sha256: "6c37e60a7e9139b6cb143615b740663f427ffd5162f47c06eb8b9632fc217520"
+      sha256: "2456534364fe2be73edb694a550daed1d29e9b88ebba2dae05e196c96db1e691"
       url: "https://pub.dev"
     source: hosted
-    version: "2.3.7"
+    version: "2.4.0"
   grpc:
     dependency: "direct dev"
     description:
       name: grpc
-      sha256: "0cde49bc17f6b1e96c374ad1b5d389816cc8ade2015f24294eaa76193de87090"
+      sha256: b33a44dec7c764b83a0a797ab07515800e5262b33bd13f2688cc03defbda07f8
       url: "https://pub.dev"
     source: hosted
-    version: "5.2.0"
+    version: "5.2.1"
   hooks:
     dependency: transitive
     description:
@@ -321,10 +321,10 @@ packages:
     dependency: transitive
     description:
       name: http2
-      sha256: "382d3aefc5bd6dc68c6b892d7664f29b5beb3251611ae946a98d35158a82bbfa"
+      sha256: "27348caf6edf1a0dc12cf328fdbec5656ffd61ba8fbd0ebb1473edb04b1f0336"
       url: "https://pub.dev"
     source: hosted
-    version: "2.3.1"
+    version: "3.2.0"
   http_multi_server:
     dependency: transitive
     description:
@@ -673,18 +673,18 @@ packages:
     dependency: transitive
     description:
       name: shelf_packages_handler
-      sha256: "89f967eca29607c933ba9571d838be31d67f53f6e4ee15147d5dc2934fee1b1e"
+      sha256: "7b777031586485816f79d8ea15470dcac045aee762d77b930185ae23374721ab"
       url: "https://pub.dev"
     source: hosted
-    version: "3.0.2"
+    version: "3.0.3"
   shelf_static:
     dependency: transitive
     description:
       name: shelf_static
-      sha256: "480504af9e5323899c5be26a4f6c2fc4437d50954d39842f0290f4ae733d57b4"
+      sha256: fe0820d26d78b824abb2d5bfdecf10606b586144c43b8304402c1c3fb1df62dd
       url: "https://pub.dev"
     source: hosted
-    version: "1.2.0"
+    version: "1.2.1"
   shelf_web_socket:
     dependency: transitive
     description:
@@ -726,10 +726,10 @@ packages:
     dependency: "direct dev"
     description:
       name: sqlite3
-      sha256: "1ae2e821614e7b69628ecb64273e8bc5401b14ab166ee7ea0035c35bb136cbd7"
+      sha256: "8efa54b108f59226dbbadde218c7949e87ebccbe29eb9fa69d3dede486cb1e7d"
       url: "https://pub.dev"
     source: hosted
-    version: "3.9.2"
+    version: "3.9.3"
   stack_trace:
     dependency: transitive
     description:
