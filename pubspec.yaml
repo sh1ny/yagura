@@ -16,7 +16,7 @@ workspace:
 
 dev_dependencies:
   args: ^2.7.0
-  grpc: ^5.2.0
+  grpc: ^5.2.1
   path: ^1.9.1
   sqlite3: ^3.7.1
   yagura_proto: ^0.1.0
