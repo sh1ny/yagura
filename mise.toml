@@ -1,5 +1,5 @@
 [tools]
-flutter = "3.50.3"
+flutter = "3.50.4"
 "aqua:orhun/git-cliff" = "2.14.2"
 "aqua:protocolbuffers/protobuf/protoc" = "36.2"
 
